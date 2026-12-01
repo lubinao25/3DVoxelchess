@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VoxelChess.Core/VoxelChess.Core.csproj" />
+    <Project Path="src/VoxelChess.Game/VoxelChess.Game.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/VoxelChess.Tests/VoxelChess.Tests.csproj" />
+  </Folder>
+</Solution>
